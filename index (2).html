@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ONUR HAX MARKET</title>
+<meta name="claude:search" content="PUBG Mobile temalı key market sitesi. Kullanıcılar kayıt olur, TL veya dolar bakiyesiyle key satın alır. Kurucu paneli ile kategori, stok, kullanıcı ve ban yönetilir. Turuncu neon, animasyonlu oyun arayüzü.">
+<style>
+:root{color-scheme:dark;--bg:#0b0d10;--card:#151a21;--or:#f5a623;--or2:#ff6a00;--tx:#e8edf3;--mu:#8b97a6;--rd:#ff3b3b;--gr:#2ecc71;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Rajdhani,"Segoe UI",Arial,sans-serif;min-height:100vh;overflow-x:hidden;zoom:.88}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(circle at 20% 10%,#f5a62322,transparent 40%),radial-gradient(circle at 80% 90%,#ff6a0022,transparent 40%);animation:pulse 6s infinite alternate;z-index:-1}
+body::after{content:"";position:fixed;inset:0;background:repeating-linear-gradient(0deg,#ffffff06 0 1px,transparent 1px 4px);pointer-events:none;z-index:-1}
+@keyframes pulse{to{opacity:.4}}@keyframes glow{0%,100%{text-shadow:0 0 8px var(--or),0 0 20px var(--or2)}50%{text-shadow:0 0 2px var(--or)}}
+@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}@keyframes shine{to{left:130%}}
+@keyframes fl{0%{transform:translateY(100vh);opacity:0}10%{opacity:1}100%{transform:translateY(-10vh);opacity:0}}
+.sp{position:fixed;width:3px;height:3px;background:var(--or);border-radius:50%;box-shadow:0 0 8px var(--or);animation:fl linear infinite;z-index:-1}
+header{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#0b0d10ee;border-bottom:2px solid var(--or);position:sticky;top:env(safe-area-inset-top,0px);z-index:20}
+.logo{font-weight:900;font-size:18px;letter-spacing:2px;color:var(--or);animation:glow 3s infinite;flex:1;cursor:pointer}
+.bal{font-size:13px;background:#1d242d;border:1px solid #f5a62355;padding:4px 8px;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+.ib{background:none;border:1px solid var(--or);color:var(--or);width:38px;height:38px;font-size:20px;cursor:pointer;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+main{max-width:900px;margin:0 auto;padding:14px;animation:up .5s}
+h2{color:var(--or);letter-spacing:1px;text-transform:uppercase;margin:6px 0 12px;border-left:4px solid var(--or2);padding-left:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid #2a323d;padding:12px;position:relative;overflow:hidden;transition:.25s;animation:up .5s both}
+.card:hover{border-color:var(--or);transform:translateY(-4px);box-shadow:0 0 18px #f5a62344}
+.card::after{content:"";position:absolute;top:0;left:-60%;width:30%;height:100%;background:linear-gradient(90deg,transparent,#ffffff22,transparent);transform:skewX(-20deg)}
+.card:hover::after{animation:shine .8s}
+.card img{width:100%;height:100px;object-fit:cover;background:#222;margin-bottom:8px}
+.ph{height:100px;background:linear-gradient(135deg,#2a323d,#151a21);display:flex;align-items:center;justify-content:center;font-size:36px;margin-bottom:8px}
+.pr{color:var(--or);font-weight:900;font-size:18px}.mu{color:var(--mu);font-size:13px}
+button.b,a.b{display:inline-block;background:linear-gradient(90deg,var(--or),var(--or2));color:#111;border:0;padding:10px 16px;font-weight:900;font-family:inherit;cursor:pointer;text-decoration:none;text-transform:uppercase;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%);transition:.2s;font-size:14px}
+button.b:hover,a.b:hover{filter:brightness(1.2);transform:scale(1.04)}.b.r{background:var(--rd);color:#fff}.b.g{background:#2a323d;color:var(--tx)}.b.s{padding:6px 10px;font-size:12px}
+input,select,textarea{width:100%;background:#0f1318;border:1px solid #2f3945;color:var(--tx);padding:11px;margin:5px 0 10px;font-family:inherit;font-size:15px}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--or);box-shadow:0 0 8px #f5a62366}
+.box{background:var(--card);border:1px solid #2a323d;padding:16px;margin-bottom:14px;animation:up .5s}
+.auth{max-width:380px;margin:30px auto}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tabs button{flex:1}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #222a33;flex-wrap:wrap;font-size:14px}
+.st{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}.st div{background:var(--card);border:1px solid var(--or);padding:12px;text-align:center}.st b{display:block;font-size:26px;color:var(--or)}
+.dr{position:fixed;top:0;right:-280px;width:260px;height:100%;background:#10151b;border-left:2px solid var(--or);z-index:40;padding:60px 14px;transition:.3s;display:flex;flex-direction:column;gap:8px}.dr.o{right:0}
+.md{position:fixed;inset:0;background:#000b;z-index:50;display:flex;align-items:center;justify-content:center;padding:16px}.md>div{background:var(--card);border:2px solid var(--or);padding:20px;max-width:380px;width:100%;animation:up .3s;word-break:break-all}
+.key{background:#000;border:1px dashed var(--or);padding:10px;color:var(--gr);font-family:monospace;margin:10px 0}
+.tag{font-size:11px;padding:2px 6px;border:1px solid var(--or);color:var(--or)}.ban{color:var(--rd)}
+.nav{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 12px;padding:20px 14px 12px;background:linear-gradient(#0b0d10,transparent);max-width:900px;margin:0 auto}
+.nav button{background:#0f130e;color:var(--tx);border:2px solid #7a5f1c;border-radius:12px;padding:10px 4px;width:100%;font:700 13px Rajdhani,Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;cursor:pointer;box-shadow:0 4px 0 #000;transition:.2s}
+.nav button:hover{border-color:var(--or);transform:translateY(-2px)}
+.nav button.on{background:linear-gradient(#ffd24d,#f59e0b);color:#111;border-color:#ffb300;box-shadow:0 4px 0 #8a5a00,0 0 14px #f5a62388}
+.dm{--b:#3da5ff;background:#11151b;border:1px solid #1f3a57;border-radius:16px;overflow:hidden;box-shadow:0 0 30px #3da5ff22}
+.dm .tb{display:flex;align-items:center;gap:6px;padding:12px 14px;font-weight:900;letter-spacing:1px}.dm .tb i{width:11px;height:11px;border-radius:50%}.dm .tb span{margin-left:8px;color:var(--b)}.dm .tb em{margin-left:auto;font-style:normal;font-size:12px;color:var(--gr)}
+.dm .dt{display:flex;padding:0 8px;border-bottom:1px solid #1f2a36}.dm .dt button{flex:1;background:none;border:0;color:var(--mu);padding:12px 4px;font:700 14px Rajdhani,Arial,sans-serif;border-bottom:2px solid transparent;cursor:pointer}.dm .dt button.on{color:#fff;background:#0f2236;border-bottom-color:var(--b)}
+.dm .tg{display:flex;justify-content:space-between;align-items:center;padding:13px 16px;font-size:15px;cursor:pointer}
+.sw{width:46px;height:25px;border-radius:13px;background:#2a2f36;position:relative;transition:.25s}.sw::after{content:"";position:absolute;top:3px;left:3px;width:19px;height:19px;border-radius:50%;background:#fff;transition:.25s}.sw.on{background:var(--b);box-shadow:0 0 12px var(--b)}.sw.on::after{left:24px}
+.dm .sl{display:flex;align-items:center;gap:10px;padding:10px 16px}.dm .sl span{min-width:80px}.dm .sl input{padding:0;margin:0;flex:1;accent-color:#3da5ff}.dm .sl b{color:var(--b);min-width:46px;text-align:right}
+.dm .st2{position:relative;background:radial-gradient(circle at 50% 60%,#3da5ff22,transparent 60%),repeating-linear-gradient(0deg,#3da5ff10 0 1px,transparent 1px 28px),repeating-linear-gradient(90deg,#3da5ff10 0 1px,transparent 1px 28px);margin-top:8px;padding:10px 0;display:flex;justify-content:center}
+@keyframes dsh{to{stroke-dashoffset:-40}}@keyframes frot{to{transform:rotate(360deg)}}@keyframes bob{50%{transform:translateY(-4px)}}
+.bx{stroke-dasharray:10 6;animation:dsh 1.2s linear infinite}.fv{transform-origin:100px 150px;animation:frot 14s linear infinite}.sd{animation:bob 3s ease-in-out infinite}
+@keyframes fa{0%{opacity:1;transform:scale(.4)}100%{opacity:0;transform:scale(1.7)}}.fl{transform-box:fill-box;transform-origin:center;animation:fa .25s ease-out forwards}@keyframes tr{0%{stroke-dashoffset:120;opacity:1}100%{stroke-dashoffset:0;opacity:0}}.tc{stroke-dasharray:120;animation:tr .3s linear forwards}@keyframes hit{0%{opacity:1;transform:scale(.6)}100%{opacity:0;transform:scale(1.5)}}.ht{transform-box:fill-box;transform-origin:center;animation:hit .5s forwards}@keyframes sh{20%{transform:translateX(-6px)}50%{transform:translateX(6px)}80%{transform:translateX(-3px)}}.hurt{animation:sh .3s}.dd{opacity:0}.bl{transform-box:fill-box;transform-origin:center;animation:bs .5s ease-out forwards}@keyframes bs{from{transform:translate(0,0) scale(.3);opacity:1}to{transform:translate(var(--dx),var(--dy)) scale(1);opacity:.9}}.dp{stroke-dasharray:40;animation:dr .8s ease-out forwards}@keyframes dr{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}
+@keyframes tap{40%{transform:scale(.92);filter:brightness(1.6);box-shadow:0 0 24px var(--or)}}.tap{animation:tap .28s}
+</style></head><body>
+<div id="sp"></div><div id="hd"></div><main id="app"></main><div id="mdl"></div>
+<script>
+const FK="onurhax@gmail.com",FP="onur6565",TG="https://t.me/onurhaxowner",WP="https://wa.me/4531460653";
+let DB={users:[],cats:[],log:[]},S=null,V="home",T="cat",MENU=false;
+try{DB=JSON.parse(localStorage.getItem("pm_db"))||DB}catch(e){}
+try{S=localStorage.getItem("pm_s")}catch(e){}
+const save=()=>{try{localStorage.setItem("pm_db",JSON.stringify(DB))}catch(e){}};
+const U=()=>DB.users.find(u=>u.email===S);DB.sup=DB.sup||{};
+const E=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const cs=c=>c==="USD"?"$":"₺";
+if(!DB.users.find(u=>u.email===FK)){DB.users.push({email:FK,pass:FP,name:"KURUCU",tl:0,usd:0,banned:false,founder:true,last:0,inv:[]});save()}
+for(let i=0;i<25;i++){const d=document.createElement("i");d.className="sp";d.style.cssText=`left:${Math.random()*100}%;animation-duration:${6+Math.random()*10}s;animation-delay:${Math.random()*8}s`;sp.appendChild(d)}
+setInterval(()=>{const u=U();if(u){u.last=Date.now();save()}},30000);
+function go(v){V=v;MENU=false;draw()}
+function modal(h){mdl.innerHTML=`<div class="md"><div>${h}<br><br><button class="b g" onclick="mdl.innerHTML=''">Kapat</button></div></div>`}
+function ask(t,fn){window._f=fn;mdl.innerHTML=`<div class="md"><div><h2>${t}</h2><button class="b" onclick="mdl.innerHTML='';_f()">Evet</button> <button class="b g" onclick="mdl.innerHTML=''">Hayır</button></div></div>`}
+function draw(){
+ const u=U();
+ if(u&&u.banned){hd.innerHTML="";app.innerHTML=`<div class="box auth"><h2 class="ban">BANLANDIN</h2><p>Hesabın yasaklandı.</p><button class="b" onclick="out()">Çıkış</button></div>`;return}
+ if(DB.open===false&&u&&!u.founder){hd.innerHTML="";app.innerHTML=`<div class="box auth"><h2 class="ban">SİTE KAPALI</h2><p>Site şu an bakımda. Daha sonra tekrar dene.</p><button class="b" onclick="out()">Çıkış</button></div>`;return}
+ if(!u){hd.innerHTML=`<header><div class="logo">ONUR HAX MARKET</div></header>`;return authV()}
+ u.last=Date.now();save();
+ hd.innerHTML=`<header><div class="logo" onclick="go('home')">⚡ ONUR HAX</div><div class="bal">₺${(+u.tl).toFixed(2)} | $${(+u.usd).toFixed(2)}</div><button class="ib" onclick="go('prof')">👤</button>${u.founder?`<button class="ib" onclick="MENU=!MENU;draw()">☰</button>`:""}</header>
+ ${u.founder?`<div class="dr ${MENU?'o':''}"><button class="b" onclick="T='cat';go('adm')">Kategori Oluştur</button><button class="b" onclick="T='stk';go('adm')">Stok Ekle</button><button class="b" onclick="T='usr';go('adm')">Kullanıcılar</button><button class="b" onclick="T='pay';go('adm')">Para Gönder</button><button class="b g" onclick="MENU=false;draw()">Kapat</button></div>`:""}<nav class="nav">${[["home","Mağaza"],["ord","Siparişlerim"],["bal","Bakiye"],["prof","Profil"],["dur","Durum"],["load","Bakiye Yükle"],["demo","Deneme"],["sup","Destek"]].map(x=>`<button class="${V===x[0]?'on':''}" onclick="go('${x[0]}')">${x[1]}</button>`).join("")}</nav>`;
+ ({home,prof,bal,adm,ord,dur,load,demo,sup})[V](u);
+}
+function authV(){
+ app.innerHTML=`<div class="box auth"><h2>${V==="reg"?"Kayıt Ol":"Giriş Yap"}</h2>
+ ${V==="reg"?`<input id="n" placeholder="Kullanıcı adı">`:""}<input id="e" type="email" placeholder="E-posta"><input id="p" type="password" placeholder="Şifre">
+ <button class="b" onclick="${V==="reg"?"reg()":"login()"}">${V==="reg"?"Kayıt Ol":"Giriş"}</button>
+ <button class="b g" onclick="V='${V==="reg"?"login":"reg"}';draw()">${V==="reg"?"Giriş'e dön":"Hesap oluştur"}</button><hr style="border-color:#2a323d;margin:14px 0">
+ <button class="b g" style="width:100%" onclick="gl()">G Google / Gmail ile devam et</button></div>`}
+function reg(){const e=$v("e").toLowerCase(),p=$v("p"),n=$v("n");
+ if(!e.includes("@")||p.length<4||!n)return modal("Tüm alanları doldur (şifre en az 4).");
+ if(DB.users.find(u=>u.email===e))return modal("Bu e-posta kayıtlı.");
+ DB.users.push({email:e,pass:p,name:n,tl:0,usd:0,banned:false,last:Date.now(),inv:[]});save();S=e;ls();V="home";draw()}
+function login(){const e=$v("e").toLowerCase(),u=DB.users.find(x=>x.email===e&&x.pass===$v("p"));
+ if(!u)return modal("E-posta veya şifre yanlış.");S=e;ls();V="home";draw()}
+function gl(){const L=DB.users.filter(x=>x.pass==="google");
+ mdl.innerHTML=`<div class="md"><div style="background:#fff;color:#202124;border-color:#dadce0"><div style="font-size:22px;font-weight:700;text-align:center"><span style="color:#4285f4">G</span><span style="color:#ea4335">o</span><span style="color:#fbbc05">o</span><span style="color:#4285f4">g</span><span style="color:#34a853">l</span><span style="color:#ea4335">e</span></div><h3 style="text-align:center;margin:8px 0">Hesap seçin</h3><div class="mu" style="text-align:center">ONUR HAX MARKET'e devam etmek için</div>
+ ${L.map(x=>`<div onclick="glo('${E(x.email)}')" style="display:flex;gap:12px;align-items:center;padding:12px 6px;border-top:1px solid #dadce0;cursor:pointer"><span style="width:36px;height:36px;border-radius:50%;background:#1a73e8;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700">${E(x.email[0].toUpperCase())}</span><span style="text-align:left"><b>${E(x.name)}</b><br><span class="mu">${E(x.email)}</span></span></div>`).join("")}
+ <div onclick="gl2()" style="display:flex;gap:12px;align-items:center;padding:12px 6px;border-top:1px solid #dadce0;cursor:pointer"><span style="width:36px;height:36px;border-radius:50%;border:1px solid #dadce0;display:flex;align-items:center;justify-content:center">👤</span><b>Başka bir hesap kullan</b></div><br><button class="b g" onclick="mdl.innerHTML=''">İptal</button></div></div>`}
+function gl2(){mdl.innerHTML=`<div class="md"><div><h2>Google Hesabı</h2><input id="ge" type="email" placeholder="Gmail adresin"><button class="b" onclick="glo()">Devam</button> <button class="b g" onclick="gl()">Geri</button></div></div>`}
+function glo(x){const e=(x||$v("ge")).toLowerCase();if(!e.endsWith("@gmail.com"))return modal("Geçerli bir Gmail adresi gir.");
+ let u=DB.users.find(x=>x.email===e);if(u&&u.pass!=="google")return modal("Bu e-posta şifreyle kayıtlı. Şifrenle giriş yap.");if(!u){u={email:e,pass:"google",name:e.split("@")[0],tl:0,usd:0,banned:false,last:Date.now(),inv:[]};DB.users.push(u);save()}
+ S=e;ls();mdl.innerHTML="";V="home";draw()}
+const $v=i=>document.getElementById(i).value.trim();
+function ls(){try{localStorage.setItem("pm_s",S||"")}catch(e){}}
+function out(){S=null;ls();V="login";draw()}
+function home(){
+ app.innerHTML=`<h2>Market</h2><div class="grid">${DB.cats.map((c,i)=>`<div class="card" style="animation-delay:${i*.07}s">${c.img?`<img src="${E(c.img)}" alt="" onerror="this.outerHTML='<div class=ph>🎯</div>'">`:`<div class="ph">🎯</div>`}<b>${E(c.name)}</b><div class="pr">${cs(c.cur)}${c.price}</div><div class="mu">Stok: ${c.keys.length}</div><br><button class="b s" onclick="buy('${c.id}')">Satın Al</button></div>`).join("")||'<p class="mu">Henüz ürün yok.</p>'}</div>`}
+function buy(id){const c=DB.cats.find(x=>x.id===id);
+ if(!c.keys.length)return modal("Stok tükendi.");
+ ask(`${E(c.name)} ürününü ${cs(c.cur)}${c.price} karşılığında satın almak istiyor musun?`,()=>{
+  const u=U(),f=c.cur==="USD"?"usd":"tl";
+  if(u[f]<c.price)return modal("Yetersiz bakiye. Bakiye Ekle sayfasına bak.");
+  const k=c.keys.shift();u[f]-=c.price;u.inv.push({n:c.name,k,t:Date.now()});save();draw();
+  modal(`<h2>Satın alındı ✔</h2>${E(c.name)}<div class="key">${E(k)}</div><button class="b" data-k="${E(k)}" onclick="cpy(this.dataset.k,this)">Kopyala</button><p class="mu">Key profilinde de kayıtlı.</p>`)})}
+function prof(u){
+ const n=DB.users.length,a=DB.users.filter(x=>Date.now()-x.last<120000).length;
+ app.innerHTML=`<h2>Profil</h2><div class="st"><div><b>${n}</b>Toplam Kullanıcı</div><div><b>${a}</b>Aktif Kullanıcı</div></div>
+ <div class="box"><b>${E(u.name)}</b> ${u.founder?'<span class="tag">KURUCU</span>':""}<br><span class="mu">${E(u.email)}</span><p>₺${(+u.tl).toFixed(2)} &nbsp; $${(+u.usd).toFixed(2)}</p>
+ <button class="b" onclick="go('load')">Bakiye Yükle</button> <button class="b r" onclick="out()">Çıkış</button></div>
+ <h2>Satın Aldıklarım</h2><div class="box">${u.inv.slice().reverse().map(o=>`<div class="row"><span>${E(o.n)}</span><span class="key" style="margin:0">${E(o.k)}</span></div>`).join("")||'<span class="mu">Henüz yok.</span>'}</div>`}
+function bal(u){app.innerHTML=`<h2>Bakiye</h2><div class="st"><div><b>₺${(+u.tl).toFixed(2)}</b>TL Bakiye</div><div><b>$${(+u.usd).toFixed(2)}</b>Dolar Bakiye</div></div><button class="b" onclick="go('load')">Bakiye Yükle</button>`}
+function ord(u){app.innerHTML=`<h2>Siparişlerim</h2><div class="box">${u.inv.slice().reverse().map(o=>`<div class="row"><span>${E(o.n)}<br><span class="mu">${new Date(o.t).toLocaleString("tr-TR")}</span></span><span class="key" style="margin:0">${E(o.k)}</span></div>`).join("")||'<span class="mu">Henüz sipariş yok.</span>'}</div>`}
+function dur(){const a=DB.users.filter(x=>Date.now()-x.last<120000).length;app.innerHTML=`<h2>Durum</h2><div class="st"><div><b>${DB.users.length}</b>Toplam Kullanıcı</div><div><b>${a}</b>Aktif Kullanıcı</div><div><b>${DB.cats.length}</b>Ürün</div><div><b style="color:var(--gr)">AÇIK</b>Site Durumu</div></div>`}
+const DM={t:"vis",hp:100,shot:0,f:114,s:3.4,on:{"Player ESP":1,"Box ESP":1,"Skeleton":1,"Health Bar":1,"Distance":1,"Enable Aimbot":1,"Prediction":1,"Bunny Hop":1}};
+const DT={vis:["Player ESP","Box ESP","Skeleton","Chams","Health Bar","Distance","Snaplines"],aim:["Enable Aimbot","Silent Aim","Triggerbot","Prediction","Show FOV"],mov:["Bunny Hop","Fast Run","No Fall Damage","Auto Strafe"],msc:["Radar","Loot ESP","Vehicle ESP"]},DN={vis:"Visuals",aim:"Aimbot",mov:"Movement",msc:"Misc"};
+function dtg(k){DM.on[k]=!DM.on[k];demo()}
+function shoot(e){if(DM.hp<=0||!(DM.on["Enable Aimbot"]||DM.on["Silent Aim"]))return;const el=e.target,p=el.getAttribute&&el.getAttribute("data-p");if(!p)return;const r=el.getBoundingClientRect(),b=el.getBBox(),u=Math.min(.85,Math.max(.15,(e.clientX-r.left)/r.width)),v=Math.min(.85,Math.max(.15,(e.clientY-r.top)/r.height));fire(p==="h",+(b.x+b.width*u).toFixed(1),+(b.y+b.height*v).toFixed(1));demo()}
+function dtab(t){DM.t=t;demo()}
+const fx=()=>`<g><polygon class="fl" points="4,200 16,192 20,200 30,198 22,206 28,214 16,210 8,216 10,206" fill="#ffd24d"/><circle class="fl" cx="18" cy="203" r="7" fill="#fff"/><line class="tc" x1="28" y1="200" x2="${DM.hx}" y2="${DM.hy}" stroke="#ffe9a8" stroke-width="2.5"/><g transform="translate(${DM.hx-100} ${DM.hy-114})"><g class="ht"><circle cx="100" cy="114" r="9" fill="none" stroke="#ff3b3b" stroke-width="2"/><path d="M100 98v8M100 122v8M84 114h8M108 114h8" stroke="#ff3b3b" stroke-width="2"/></g></g>${blood(DM.hx,DM.hy,DM.hd)}${DM.hd?`<text class="ht" x="100" y="30" text-anchor="middle" fill="#ff3b3b" font-size="14" font-weight="900">HEADSHOT</text>`:""}</g>`;
+const HIT=`<g fill="#000" fill-opacity="0"><ellipse data-p="h" cx="100" cy="57" rx="17" ry="19"/><rect data-p="t" x="68" y="76" width="64" height="80"/><rect data-p="a" x="44" y="86" width="28" height="52"/><rect data-p="a" x="128" y="86" width="34" height="46"/><rect data-p="l" x="76" y="154" width="24" height="84"/><rect data-p="l" x="100" y="154" width="24" height="84"/></g>`;
+const stains=()=>(DM.st||[]).map(p=>`<circle cx="${p.x}" cy="${p.y}" r="${p.h?5:2.5}" fill="${p.h?'#7a0a0a':'#b00000'}" opacity=".85"/>`).join("");
+const blood=(x,y,hd)=>{let s="";const n=hd?18:8;for(let i=0;i<n;i++){const a=Math.random()*6.28,d=hd?10+Math.random()*28:4+Math.random()*13,r=hd?1.5+Math.random()*3.5:1+Math.random()*2;s+=`<circle class="bl" style="--dx:${(Math.cos(a)*d).toFixed(1)}px;--dy:${(Math.sin(a)*d).toFixed(1)}px" cx="${x}" cy="${y}" r="${r.toFixed(1)}" fill="${hd?'#8b0000':'#c1121f'}"/>`}if(hd)for(let i=0;i<3;i++)s+=`<path class="dp" d="M${x-6+i*6} ${y}v${14+i*7}" stroke="#7a0a0a" stroke-width="3" stroke-linecap="round" fill="none"/>`;return s};
+function gun(){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state==="suspended")AC.resume();const t=AC.currentTime,len=Math.floor(AC.sampleRate*.5),b=AC.createBuffer(1,len,AC.sampleRate),d=b.getChannelData(0);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3);const n=AC.createBufferSource();n.buffer=b;const f=AC.createBiquadFilter();f.type="lowpass";f.frequency.setValueAtTime(7000,t);f.frequency.exponentialRampToValueAtTime(400,t+.35);const g=AC.createGain();g.gain.setValueAtTime(1,t);g.gain.exponentialRampToValueAtTime(.001,t+.45);n.connect(f);f.connect(g);g.connect(AC.destination);n.start(t);const o=AC.createOscillator(),og=AC.createGain();o.type="sine";o.frequency.setValueAtTime(170,t);o.frequency.exponentialRampToValueAtTime(35,t+.15);og.gain.setValueAtTime(.9,t);og.gain.exponentialRampToValueAtTime(.001,t+.22);o.connect(og);og.connect(AC.destination);o.start(t);o.stop(t+.25)}catch(e){}}
+function fire(hd,x,y){gun();DM.shot=1;DM.hd=hd;DM.hx=x;DM.hy=y;DM.st=DM.st||[];DM.st.push({x:x,y:y,h:hd});DM.hp=Math.max(0,DM.hp-(hd?8+Math.floor(Math.random()*7):2+Math.floor(Math.random()*3)));clearTimeout(DM.tm);DM.tm=setTimeout(()=>{DM.shot=0;if(DM.hp<=0){DM.hp=100;DM.st=[]}if(V==="demo")demo()},DM.hp<=0?1800:900)}
+function demo(){
+ const L=DT[DM.t].map(k=>`<div class="tg" onclick="dtg('${k}')"><span>${k}</span><i class="sw ${DM.on[k]?'on':''}"></i></div>`).join("");
+ const SL=DM.t==="aim"?`<div class="sl"><span>FOV</span><input type="range" min="30" max="180" value="${DM.f}" oninput="DM.f=this.value;fv.textContent=this.value+'°'"><b id="fv">${DM.f}°</b></div><div class="sl"><span>Smoothing</span><input type="range" min="1" max="10" step="0.1" value="${DM.s}" oninput="DM.s=this.value;sv.textContent=this.value"><b id="sv">${DM.s}</b></div>`:"";
+ const sk=DM.on["Skeleton"]&&DM.hp>0,bx=DM.on["Box ESP"]&&DM.hp>0,fo=DM.on["Show FOV"];
+ app.innerHTML=`<h2>Deneme Menü</h2><div class="dm"><div class="tb"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>ONUR HAX</span><em>● DENEME</em></div>
+ <div class="dt">${Object.keys(DN).map(k=>`<button class="${DM.t===k?'on':''}" onclick="dtab('${k}')">${DN[k]}</button>`).join("")}</div>${L}${SL}
+ <div class="st2"><svg width="230" height="300" viewBox="0 0 200 270" onclick="shoot(event)" style="cursor:crosshair">
+ ${fo?`<circle class="fv" cx="100" cy="150" r="95" fill="none" stroke="#3da5ff" stroke-dasharray="3 6" opacity=".7"/>`:""}
+ <g class="${DM.hp<=0?'dd':DM.shot?'hurt':'sd'}"><g stroke-linecap="round" fill="none"><line x1="89" y1="152" x2="88" y2="190" stroke="#c9cdd3" stroke-width="18"/><line x1="88" y1="190" x2="87" y2="226" stroke="#b8bdc4" stroke-width="13"/><line x1="111" y1="152" x2="112" y2="190" stroke="#c9cdd3" stroke-width="18"/><line x1="112" y1="190" x2="113" y2="226" stroke="#b8bdc4" stroke-width="13"/></g><rect x="74" y="226" width="24" height="10" rx="5" fill="#a4aab2"/><rect x="102" y="226" width="24" height="10" rx="5" fill="#a4aab2"/><circle cx="88" cy="190" r="7" fill="#8a9097"/><circle cx="112" cy="190" r="7" fill="#8a9097"/><path d="M70 88Q100 78 130 88L124 128L123 152Q100 162 77 152L76 128Z" fill="#d6d9de"/><path d="M100 82V156" stroke="#aeb4bb" stroke-width="1.5" fill="none"/><path d="M82 128Q100 134 118 128" stroke="#aeb4bb" stroke-width="1.5" fill="none"/><path d="M77 150Q100 158 123 150" stroke="#aeb4bb" stroke-width="1.5" fill="none"/><circle cx="100" cy="152" r="8" fill="#8a9097"/><rect x="94" y="70" width="12" height="16" rx="5" fill="#b8bdc4"/><g stroke-linecap="round" fill="none"><line x1="72" y1="94" x2="60" y2="114" stroke="#c9cdd3" stroke-width="12"/><line x1="60" y1="114" x2="54" y2="130" stroke="#b8bdc4" stroke-width="10"/><line x1="128" y1="94" x2="146" y2="110" stroke="#c9cdd3" stroke-width="12"/><line x1="146" y1="110" x2="152" y2="122" stroke="#b8bdc4" stroke-width="10"/></g><circle cx="72" cy="94" r="8" fill="#8a9097"/><circle cx="128" cy="94" r="8" fill="#8a9097"/><circle cx="60" cy="114" r="5" fill="#8a9097"/><circle cx="146" cy="110" r="5" fill="#8a9097"/><circle cx="54" cy="132" r="5" fill="#a4aab2"/><circle cx="152" cy="124" r="5" fill="#a4aab2"/><ellipse cx="100" cy="57" rx="11" ry="14" fill="#dde0e4"/><ellipse cx="96" cy="52" rx="4" ry="7" fill="#ffffff55"/></g>
+ ${DM.hp>0?stains():""}${DM.shot?fx():""}
+ ${sk?`<g stroke="#3da5ff" stroke-width="2" fill="none"><path d="M100 58V84M100 84L72 94L54 130M100 84L128 94L152 122M100 84V150M100 150L87 228M100 150L113 228"/></g><g fill="#fff"><circle cx="100" cy="58" r="3"/><circle cx="72" cy="94" r="3"/><circle cx="128" cy="94" r="3"/><circle cx="54" cy="130" r="3"/><circle cx="152" cy="122" r="3"/><circle cx="100" cy="150" r="3"/><circle cx="87" cy="228" r="3"/><circle cx="113" cy="228" r="3"/></g>`:""}
+ ${bx?`<rect class="bx" x="30" y="30" width="140" height="228" fill="none" stroke="#3da5ff" stroke-width="2"/>`:""}
+ ${DM.on["Health Bar"]?`<rect x="30" y="22" width="140" height="5" fill="#222"/><rect x="30" y="22" width="${1.4*DM.hp}" height="5" fill="#2ecc71"/>`:""}
+ <text id="hp" x="100" y="15" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">Enemy · ${DM.hp}hp</text>
+ ${DM.on["Distance"]?`<text x="100" y="268" text-anchor="middle" fill="#3da5ff" font-size="11">42m</text>`:""}
+ ${HIT}</svg></div></div><p class="mu">Bu menü sadece görsel önizlemedir.</p>`}
+function load(){const st="display:flex;align-items:center;justify-content:center;gap:14px;padding:22px;margin-bottom:16px;border-radius:16px;color:#fff;font:900 26px Rajdhani,Arial,sans-serif;letter-spacing:2px;text-decoration:none;box-shadow:0 5px 0 #0006,0 0 22px ";
+ app.innerHTML=`<h2>Bakiye Yükle</h2>
+ <a target="_blank" rel="noopener" href="${TG}" style="${st}#229ed966;background:linear-gradient(135deg,#2aabee,#1c7fc0)"><svg width="38" height="38" viewBox="0 0 24 24"><path fill="#fff" d="M21.5 3.5L2.5 10.8l5.6 2 2 6.2 3-3.7 4.9 3.6z"/></svg>TELEGRAM</a>
+ <a target="_blank" rel="noopener" href="${WP}" style="${st}#25d36666;background:linear-gradient(135deg,#25d366,#128c4a)"><svg width="38" height="38" viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-width="2" d="M3 21l1.4-4.6A9 9 0 1 1 8 19.8z"/><path fill="#fff" d="M8.5 7.5c-.5.5-.8 1.2-.3 2.4 1 2.3 2.8 4 5 5 1.2.5 1.9.2 2.4-.3l.6-.8-2-1.2-.9.7c-1.2-.5-2.2-1.5-2.7-2.7l.7-.9-1.2-2z"/></svg>WHATSAPP</a>`}
+let SE=null,SL=[];
+const bub=(m,adm)=>m.map(x=>{const me=adm?x.f==="a":x.f==="u";return `<div style="display:flex;justify-content:${me?'flex-end':'flex-start'};margin:6px 0"><div style="max-width:80%;padding:8px 12px;background:${me?'linear-gradient(90deg,var(--or),var(--or2))':'#1d242d'};color:${me?'#111':'var(--tx)'};word-break:break-word;white-space:pre-wrap">${E(x.t)}<div style="font-size:10px;opacity:.6;margin-top:3px">${new Date(x.d).toLocaleTimeString("tr-TR",{hour:"2-digit",minute:"2-digit"})}</div></div></div>`}).join("");
+function sup(u){
+ DB.sup=DB.sup||{};
+ if(u.founder){
+  if(SE&&DB.sup[SE]){app.innerHTML=`<h2>Destek · ${E(SE)}</h2><div class="box">${bub(DB.sup[SE],true)}</div><textarea id="sm" rows="3" placeholder="Cevabını yaz"></textarea><button class="b" onclick="sendS()">Cevapla</button> <button class="b g" onclick="SE=null;draw()">Geri</button>`;return}
+  SL=Object.keys(DB.sup).sort((a,b)=>DB.sup[b].slice(-1)[0].d-DB.sup[a].slice(-1)[0].d);
+  app.innerHTML=`<h2>Destek Talepleri</h2><div class="box">${SL.map((k,i)=>{const l=DB.sup[k].slice(-1)[0];return `<div class="row" style="cursor:pointer" onclick="SE=SL[${i}];draw()"><span>${E(k)}<br><span class="mu">${E(l.t.slice(0,40))}</span></span>${l.f==="u"?'<span class="tag">YENİ</span>':""}</div>`}).join("")||'<span class="mu">Henüz mesaj yok.</span>'}</div>`;return}
+ const m=DB.sup[u.email]||[];
+ app.innerHTML=`<h2>Canlı Destek</h2><div class="box">${bub(m,false)||'<span class="mu">Sorununu yaz, kurucu cevaplayacak.</span>'}</div><textarea id="sm" rows="3" placeholder="Mesajını yaz"></textarea><button class="b" onclick="sendS()">Gönder</button>`}
+function sendS(){const u=U(),t=$v("sm"),k=u.founder?SE:u.email;if(!t||!k)return;DB.sup=DB.sup||{};(DB.sup[k]=DB.sup[k]||[]).push({f:u.founder?"a":"u",t:t.slice(0,500),d:Date.now()});save();draw()}
+function adm(u){
+ if(!u.founder)return go("home");
+ const tb=[["cat","Kategori"],["stk","Stok"],["usr","Kullanıcı"],["pay","Para"],["sit","Site"]].map(x=>`<button class="b ${T===x[0]?'':'g'} s" onclick="T='${x[0]}';draw()">${x[1]}</button>`).join("");
+ let h=`<h2>Kurucu Paneli</h2><div class="tabs">${tb}</div>`;
+ if(T==="cat")h+=`<div class="box"><input id="cn" placeholder="Ürün adı"><input id="cp" type="number" placeholder="Fiyat"><select id="cc"><option value="TL">TL ₺</option><option value="USD">Dolar $</option></select><button class="b g" style="width:100%;margin-bottom:10px" onclick="cf.click()">📷 Fotoğraf Seç (galeriden)</button><input id="cf" type="file" accept="image/*" hidden onchange="pic(this)"><img id="cpv" alt="" style="display:none;width:100%;max-height:150px;object-fit:cover;margin-bottom:10px"><button class="b" onclick="addCat()">Kategori Ekle</button></div>
+ <div class="box">${DB.cats.map(c=>`<div class="row"><span>${E(c.name)} - ${cs(c.cur)}${c.price}</span><button class="b r s" onclick="delCat('${c.id}')">Sil</button></div>`).join("")||'<span class="mu">Kategori yok</span>'}</div>`;
+ if(T==="stk")h+=`<div class="box"><select id="sc">${DB.cats.map(c=>`<option value="${c.id}">${E(c.name)} (${c.keys.length})</option>`).join("")}</select><textarea id="sk" rows="6" placeholder="Her satıra bir key&#10;ONUR-7DAY-KEY-XXXX"></textarea><button class="b" onclick="addStk()">Stok Ekle</button></div>`;
+ if(T==="usr"){const a=DB.users.filter(x=>Date.now()-x.last<120000).length;
+  h+=`<div class="st"><div><b>${DB.users.length}</b>Kullanıcı</div><div><b>${a}</b>Aktif</div></div><div class="box">${DB.users.map(x=>`<div class="row"><span>${E(x.email)}<br><span class="mu">Şifre: ${E(x.pass)} | ₺${(+x.tl).toFixed(2)} $${(+x.usd).toFixed(2)}</span>${x.banned?' <span class="ban">BANLI</span>':""}</span>${x.founder?"":`<button class="b s ${x.banned?'':'r'}" style="${x.banned?'background:var(--gr);color:#111':''}" onclick="ban('${E(x.email)}')">${x.banned?"✔ Banı Kaldır":"Banla"}</button>`}</div>`).join("")}</div>`}
+ if(T==="pay")h+=`<div class="box"><input id="pe" type="email" placeholder="Kullanıcı e-posta / Gmail"><input id="pa" type="number" placeholder="Miktar"><select id="pu"><option value="tl">TL ₺</option><option value="usd">Dolar $</option></select><button class="b" onclick="pay()">Para Gönder</button></div>`;
+ if(T==="sit")h+=`<div class="box"><h2>Site: ${DB.open===false?'<span class="ban">KAPALI</span>':'<span style="color:var(--gr)">AÇIK</span>'}</h2><p class="mu">Kapalıyken sadece kurucu girebilir.</p><button class="b ${DB.open===false?'':'r'}" onclick="DB.open=${DB.open===false};save();draw()">${DB.open===false?'Siteyi Aç':'Siteyi Kapat'}</button></div>`;
+ app.innerHTML=h}
+function addCat(){const n=$v("cn"),p=+$v("cp");if(!n||!(p>0))return modal("Ad ve fiyat gir.");
+ DB.cats.push({id:"c"+Date.now(),name:n,price:p,cur:cc.value,img:window.PIC||"",keys:[]});window.PIC="";save();draw()}
+function pic(el){const f=el.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const m=500,k=Math.min(1,m/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=im.width*k;c.height=im.height*k;c.getContext("2d").drawImage(im,0,0,c.width,c.height);window.PIC=c.toDataURL("image/jpeg",.75);cpv.src=window.PIC;cpv.style.display="block"};im.src=r.result};r.readAsDataURL(f)}
+function delCat(id){ask("Kategori silinsin mi?",()=>{DB.cats=DB.cats.filter(c=>c.id!==id);save();draw()})}
+function addStk(){const c=DB.cats.find(x=>x.id===sc.value);if(!c)return modal("Önce kategori oluştur.");
+ const k=sk.value.split("\n").map(x=>x.trim()).filter(Boolean);c.keys.push(...k);save();draw();modal(k.length+" key eklendi.")}
+function ban(e){const u=DB.users.find(x=>x.email===e);u.banned=!u.banned;save();draw()}
+function pay(){const u=DB.users.find(x=>x.email===$v("pe").toLowerCase()),a=+$v("pa");
+ if(!u||!(a>0))return modal("Kullanıcı bulunamadı veya miktar hatalı.");u[pu.value]+=a;save();draw();modal("Gönderildi ✔")}
+let AC;function snd(){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const t=AC.currentTime,o=AC.createOscillator(),g=AC.createGain();o.type="square";o.frequency.setValueAtTime(900,t);o.frequency.exponentialRampToValueAtTime(400,t+.08);g.gain.setValueAtTime(.07,t);g.gain.exponentialRampToValueAtTime(.001,t+.1);o.connect(g);g.connect(AC.destination);o.start();o.stop(t+.1)}catch(e){}}
+function cpy(s,el){const ok=()=>{if(el){const o=el.dataset.o||el.textContent;el.dataset.o=o;el.textContent="Kopyalandı ✔";setTimeout(()=>el.textContent=o,1500)}};
+ const fb=()=>{const t=document.createElement("textarea");t.value=s;document.body.appendChild(t);t.select();try{document.execCommand("copy")}catch(e){}t.remove();ok()};
+ try{navigator.clipboard.writeText(s).then(ok,fb)}catch(e){fb()}}
+document.addEventListener("click",e=>{const kk=e.target.closest(".key");if(kk)cpy(kk.dataset.o||kk.textContent,kk);const t=e.target.closest("button,a,.card");if(!t)return;t.classList.remove("tap");void t.offsetWidth;t.classList.add("tap")},true);
+V=S&&U()?"home":"login";draw();
+</script></body></html>
